@@ -1,7 +1,7 @@
 {
   "name": "brief",
   "description": "/decide for decision briefs that end in one recommendation, and /tldr for plain-language summaries.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": { "name": "xlightxyearx" },
   "homepage": "https://github.com/to-infinity-labs/plugins",
   "repository": "https://github.com/to-infinity-labs/plugins",

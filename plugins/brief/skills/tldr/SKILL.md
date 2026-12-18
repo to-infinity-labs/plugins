@@ -1,8 +1,7 @@
 ---
 name: tldr
-description: 'Give a short summary in plain concise words with zero jargon. Use on "/tldr", "tldr", "in plain english", "plain words", "no jargon", "explain simply", "what does that actually mean", "shorter version". Replaces the previous answer rather than appending a summary to it. Accepts a length dial — "/tldr 3" for three bullets, "/tldr one line" for one sentence.'
+description: 'Gives a plain-words summary on "/tldr", "tldr", "in plain english", "plain words", "no jargon", "explain simply", "what does that actually mean", "shorter version". Restates the last answer, or a named subject, short and with zero jargon, replacing that answer rather than appending a summary to it. Accepts a length dial — "/tldr 3" for three bullets, "/tldr one line" for one sentence.'
 argument-hint: what to summarize, or a length (3, one line), or blank
-user_invocable: true
 ---
 
 # /tldr
@@ -17,8 +16,8 @@ If it names something — a file, a concept, a pasted block — summarize that. 
 it's empty, the subject is the last substantive answer or the current topic.
 
 `/tldr` on the heels of a long answer means "say that again, shorter and
-plainer." It **replaces** that answer. Never append a summary section to what
-you just wrote and never re-explain first.
+plainer." It **replaces** that answer: don't append a summary section to what
+you just wrote, and don't re-explain first.
 
 ## Length dial
 
@@ -31,8 +30,8 @@ subject is whatever's live:
 - `/tldr 3 the auth options` → both: three bullets, about that subject
 
 A requested length is a hard ceiling. If it genuinely can't hold the truth, say
-the one thing that fits and add a single line naming what got left out. Never
-quietly overrun the dial.
+the one thing that fits and add a single line naming what got left out, rather
+than quietly overrunning the dial.
 
 ## Chaining after /decide
 
@@ -42,8 +41,8 @@ read them and are asking for the punchline.
 
 ## The jargon rule
 
-This is the load-bearing part and the easiest one to quietly skip. **Never use
-the term. Describe the thing.** Ordinary words, even when it takes a few more:
+This is the part most easily skipped. Don't use the term; describe the thing,
+in ordinary words, even when it takes a few more:
 
 - "idempotent retries prevent duplicate writes" → "if it runs twice, nothing
   gets written twice"
@@ -54,7 +53,7 @@ the term. Describe the thing.** Ordinary words, even when it takes a few more:
 - "we need to decouple these services" → "right now you can't change one
   without breaking the other"
 
-Three kinds of jargon, all banned:
+Three kinds of jargon, all out:
 
 - **Technical terms** — the ones above.
 - **Business filler** — "leverage", "surface area", "align on", "unlock",
@@ -67,12 +66,12 @@ pretending the system has no names.
 
 ## Plain is not vague
 
-This is the counterweight, and without it the skill produces mush. Plain words,
-specific claims. Keep every number, name, condition, and caveat that would
-change what the user does. If something is genuinely unknown, say "we don't
-know yet" in exactly those words — don't dissolve it into softness.
+Plain words, specific claims. Keep every number, name, condition, and caveat
+that would change what the user does. If something is genuinely unknown, say
+"we don't know yet" in exactly those words rather than dissolving it into
+softness.
 
-Never trade a true statement for an easier one. Simplifying to the point of
+Don't trade a true statement for an easier one. Simplifying to the point of
 being wrong is the one unrecoverable failure here; a slightly longer sentence
 is always the cheaper price.
 
@@ -80,9 +79,9 @@ is always the cheaper price.
 
 Absent a length dial: a short paragraph, or three to five bullets when the
 items are genuinely parallel. No headers, no bold labels, no preamble ("Here's
-the TL;DR:"), no closing offer. Short sentences. One idea per sentence. Ceiling
-around 150 words — go past it only when dropping a detail would make the
-summary wrong, and never past a short screen.
+the TL;DR:"), no closing offer. Short sentences, one idea each. Ceiling around
+150 words — go past it only when dropping a detail would make the summary
+wrong, and never past a short screen.
 
 ## Rules
 
